@@ -1,0 +1,77 @@
+{
+ "verified_ok": [
+  {
+   "location": "Bellhaven Court of Altoona",
+   "account": "Bellhaven Court of Altoona",
+   "account_id": "0011D2P3CWSHMF81C8",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Defiance",
+   "account": "Bellhaven of Defiance",
+   "account_id": "001R4PXTUD9R6FNN8V",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Goshen",
+   "account": "Bellhaven of Goshen",
+   "account_id": "001JQER1RMYKNRLNME",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Kalamazoo",
+   "account": "Bellhaven of Kalamazoo",
+   "account_id": "001NSHWKQD0YJLPQ20",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Maplewood",
+   "account": "Bellhaven of Maplewood",
+   "account_id": "001L3LGR6W69J8DYYV",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Marion",
+   "account": "Bellhaven of Marion",
+   "account_id": "0015L38R1Z5947ZZP7",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Meadville",
+   "account": "Bellhaven of Meadville",
+   "account_id": "001KC1NG7EZDEKKA3T",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of New Carlisle",
+   "account": "Bellhaven of New Carlisle",
+   "account_id": "001AQGPZ5G5VRES536",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Saline",
+   "account": "Bellhaven of Saline",
+   "account_id": "001MVVAPY6U5TVYRC4",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven of Wooster",
+   "account": "Bellhaven of Wooster",
+   "account_id": "001W5G121A7SMRP58M",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven Terrace of Akron",
+   "account": "Bellhaven Terrace of Akron",
+   "account_id": "0019Y4J61ZBG4R00CD",
+   "score": 1.0
+  },
+  {
+   "location": "Bellhaven Woods of Toledo",
+   "account": "Bellhaven Woods of Toledo",
+   "account_id": "0014DHACE6WQU3RMM5",
+   "score": 1.0
+  }
+ ],
+ "notes": []
+}

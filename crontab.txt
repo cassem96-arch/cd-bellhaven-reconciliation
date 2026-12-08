@@ -1,0 +1,5 @@
+# Bellhaven CRM reconciliation — daily run at 06:00 local time.
+# Regenerates proposals from the current website + CRM state.
+# Safe to re-run: decided fingerprints in state.json are never re-proposed,
+# and nothing writes to the CRM without a reviewer approving it in app.py.
+0 6 * * * cd /path/to/bellhaven-assessment && BELLHAVEN_TOKEN=... /usr/bin/python3 pipeline.py >> run.log 2>&1

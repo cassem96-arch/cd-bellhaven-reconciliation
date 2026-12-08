@@ -1,0 +1,29 @@
+# Alternative to the cron entry: run the reconciliation pipeline daily
+# on GitHub Actions. The job only *generates* proposals (proposals.json is
+# uploaded as an artifact); a human still approves changes in the review
+# app before anything writes back to the CRM. state.json must be committed
+# back (or stored as a cached artifact) so decided items are not
+# re-proposed — the cron setup above keeps it on disk naturally.
+name: bellhaven-reconciliation
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 06:00 America/New_York
+  workflow_dispatch:
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate proposals
+        env:
+          BELLHAVEN_TOKEN: ${{ secrets.BELLHAVEN_TOKEN }}
+        run: python3 pipeline.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proposals
+          path: |
+            proposals.json
+            run_report.json

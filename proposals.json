@@ -1,0 +1,434 @@
+[
+ {
+  "fingerprint": "update_name:00191H7JR16471SZ34:bellhaven-at-sycamore-ridge",
+  "kind": "update_name",
+  "title": "Update name: Bellhaven of Sycamore Ridge \u2192 Bellhaven at Sycamore Ridge",
+  "evidence": [
+   "Match score 1.00 (name 1.0, tokens 1.0, address 1.0, city 1.0).",
+   "website: 7420 Sycamore Ridge Dr, Miamisburg, OH 45342 | CRM: 7420 Sycamore Ridge Dr, Miamisburg, OH 45342",
+   "Website name: Bellhaven at Sycamore Ridge | CRM name: Bellhaven of Sycamore Ridge",
+   "Website care: Assisted Living | CRM care_type: Assisted Living",
+   "Phone differs (website (260) 365-6510 vs CRM (419) 982-7764) \u2014 not proposed for change: website numbers are not treated as authoritative.",
+   "Same facility (address matches exactly); the website carries the current name, so the CRM name is outdated."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/00191H7JR16471SZ34",
+    "body": {
+     "name": "Bellhaven at Sycamore Ridge"
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "update_name:001RJ0D7Z5MAZN5HX5:bellhaven-healthcare-centre-of-ashland",
+  "kind": "update_name",
+  "title": "Update name: Bellhaven Health Care Center of Ashland \u2192 Bellhaven Healthcare Centre of Ashland",
+  "evidence": [
+   "Match score 1.00 (name 1.0, tokens 1.0, address 1.0, city 1.0).",
+   "website: 1631 Claremont Ave, Ashland, OH 44805 | CRM: 1631 Claremont Ave, Ashland, OH 44805",
+   "Website name: Bellhaven Healthcare Centre of Ashland | CRM name: Bellhaven Health Care Center of Ashland",
+   "Website care: Short-Term Rehabilitation & Nursing | CRM care_type: Skilled Nursing",
+   "Phone differs (website (517) 314-5115 vs CRM (734) 319-7813) \u2014 not proposed for change: website numbers are not treated as authoritative.",
+   "Same facility (address matches exactly); the website carries the current name, so the CRM name is outdated."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001RJ0D7Z5MAZN5HX5",
+    "body": {
+     "name": "Bellhaven Healthcare Centre of Ashland"
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "update_name:001TZCSTBZFM6K5BGN:bellhaven-rehabilitation-nursing-of-grove-city",
+  "kind": "update_name",
+  "title": "Update name: Bellhaven Rehab and Nursing of Grove City \u2192 Bellhaven Rehabilitation & Nursing of Grove City",
+  "evidence": [
+   "Match score 0.78 (name 0.79, tokens 0.5, address 1.0, city 1.0).",
+   "website: 3985 Broadway, Grove City, OH 43123 | CRM: 3985 Broadway, Grove City, OH 43123",
+   "Website name: Bellhaven Rehabilitation & Nursing of Grove City | CRM name: Bellhaven Rehab and Nursing of Grove City",
+   "Website care: Short-Term Rehabilitation & Nursing | CRM care_type: Skilled Nursing",
+   "Same facility (address matches exactly); the website carries the current name, so the CRM name is outdated."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001TZCSTBZFM6K5BGN",
+    "body": {
+     "name": "Bellhaven Rehabilitation & Nursing of Grove City"
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "update_name:0010KJFP601YNTZVDA:the-arbors-at-bellhaven-dayton",
+  "kind": "update_name",
+  "title": "Update name: Arbors at Bellhaven Dayton \u2192 The Arbors at Bellhaven - Dayton",
+  "evidence": [
+   "Match score 1.00 (name 1.0, tokens 1.0, address 1.0, city 1.0).",
+   "website: 2210 Salem Ave, Dayton, OH 45406 | CRM: 2210 Salem Ave, Dayton, OH 45406",
+   "Website name: The Arbors at Bellhaven - Dayton | CRM name: Arbors at Bellhaven Dayton",
+   "Website care: Memory Support | CRM care_type: Memory Care",
+   "Phone differs (website (260) 254-7592 vs CRM (216) 659-9837) \u2014 not proposed for change: website numbers are not treated as authoritative.",
+   "Same facility (address matches exactly); the website carries the current name, so the CRM name is outdated."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/0010KJFP601YNTZVDA",
+    "body": {
+     "name": "The Arbors at Bellhaven - Dayton"
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "mark_duplicate:001U1750VLVJAGG1S5:00159PL81N38KM4FHM",
+  "kind": "mark_duplicate",
+  "title": "Mark Bellhaven Gardens of Monroe as duplicate of Monroe Gardens Care Center",
+  "evidence": [
+   "Same facility address: 750 Stewart Rd, Monroe, MI 48162 \u2014 recorded 3 times in the CRM under different names/parents.",
+   "Survivor: Monroe Gardens Care Center (Harborview Care Group (Parent Account)). This copy: parent Bellhaven Senior Living (Parent Account), lifetime_revenue=$0, outstanding_ar=$0.",
+   "Per CRM convention: set duplicate_of_account to the survivor and mark Inactive (no merge/delete exists in the API)."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001U1750VLVJAGG1S5",
+    "body": {
+     "duplicate_of_account": "00159PL81N38KM4FHM",
+     "status": "Inactive",
+     "note": "Duplicate of Monroe Gardens Care Center (00159PL81N38KM4FHM); same facility address. Marked Inactive."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "mark_duplicate:0011AB44D05WLA9HTX:00159PL81N38KM4FHM",
+  "kind": "mark_duplicate",
+  "title": "Mark Cedar Trail of Monroe as duplicate of Monroe Gardens Care Center",
+  "evidence": [
+   "Same facility address: 750 Stewart Road, Monroe, MI 48162 \u2014 recorded 3 times in the CRM under different names/parents.",
+   "Survivor: Monroe Gardens Care Center (Harborview Care Group (Parent Account)). This copy: parent Cedar Trail Communities (Parent Account), lifetime_revenue=$0, outstanding_ar=$0.",
+   "Per CRM convention: set duplicate_of_account to the survivor and mark Inactive (no merge/delete exists in the API)."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/0011AB44D05WLA9HTX",
+    "body": {
+     "duplicate_of_account": "00159PL81N38KM4FHM",
+     "status": "Inactive",
+     "note": "Duplicate of Monroe Gardens Care Center (00159PL81N38KM4FHM); same facility address. Marked Inactive."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "mark_duplicate:001CVBBCSDM7YHN220:001BLYF02K97SZLZHH",
+  "kind": "mark_duplicate",
+  "title": "Mark Bellhaven Shores of Erie as duplicate of Harborview Shores of Erie",
+  "evidence": [
+   "Same facility address: 4930 W Lake Rd, Erie, PA 16505 \u2014 recorded 2 times in the CRM under different names/parents.",
+   "Survivor: Harborview Shores of Erie (Harborview Care Group (Parent Account)). This copy: parent Bellhaven Senior Living (Parent Account), lifetime_revenue=$0, outstanding_ar=$0.",
+   "Per CRM convention: set duplicate_of_account to the survivor and mark Inactive (no merge/delete exists in the API)."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001CVBBCSDM7YHN220",
+    "body": {
+     "duplicate_of_account": "001BLYF02K97SZLZHH",
+     "status": "Inactive",
+     "note": "Duplicate of Harborview Shores of Erie (001BLYF02K97SZLZHH); same facility address. Marked Inactive."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "mark_duplicate:001QU150PM4Z15UA71:001EGU7BMJ942ZTRE6",
+  "kind": "mark_duplicate",
+  "title": "Mark Bellhaven of Owosso as duplicate of Bellhaven of Owosso",
+  "evidence": [
+   "Same facility address: 1120 West Main Street, Owosso, MI 48867 \u2014 recorded 2 times in the CRM under different names/parents.",
+   "Survivor: Bellhaven of Owosso (Bellhaven Senior Living (Parent Account)). This copy: parent Bellhaven Senior Living (Parent Account), lifetime_revenue=$0, outstanding_ar=$0.",
+   "Per CRM convention: set duplicate_of_account to the survivor and mark Inactive (no merge/delete exists in the API)."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001QU150PM4Z15UA71",
+    "body": {
+     "duplicate_of_account": "001EGU7BMJ942ZTRE6",
+     "status": "Inactive",
+     "note": "Duplicate of Bellhaven of Owosso (001EGU7BMJ942ZTRE6); same facility address. Marked Inactive."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "mark_duplicate:001UELXDAKFRKB8932:001JD2MWRA74LTSN24",
+  "kind": "mark_duplicate",
+  "title": "Mark Bellhaven of Port Clinton as duplicate of Harborview Nursing & Rehab of Port Clinton",
+  "evidence": [
+   "Same facility address: 1420 Harbor Point Dr, Port Clinton, OH 43452 \u2014 recorded 2 times in the CRM under different names/parents.",
+   "Survivor: Harborview Nursing & Rehab of Port Clinton (Harborview Care Group (Parent Account)). This copy: parent Bellhaven Senior Living (Parent Account), lifetime_revenue=$0, outstanding_ar=$0.",
+   "Per CRM convention: set duplicate_of_account to the survivor and mark Inactive (no merge/delete exists in the API)."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001UELXDAKFRKB8932",
+    "body": {
+     "duplicate_of_account": "001JD2MWRA74LTSN24",
+     "status": "Inactive",
+     "note": "Duplicate of Harborview Nursing & Rehab of Port Clinton (001JD2MWRA74LTSN24); same facility address. Marked Inactive."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "chow_link:001SXSF4ELF0Z2LGDM:0017JP8Z1UQ763BVK3",
+  "kind": "chow_link",
+  "title": "CHOW link: preserve Bellhaven of Sandusky (billing), point to current operator record",
+  "evidence": [
+   "Same address as Millstone Care of Sandusky (Millstone Health Partners (Parent Account)): 2715 Columbus Ave, Sandusky, OH 44870.",
+   "The facility is not on Bellhaven's current website; a record under the current operator already exists at this address.",
+   "lifetime_revenue=$130000 and outstanding_ar=$5200 \u2014 SOP: never re-parent or merge this account away. Leave it untouched except linking chow_current_account to the current account."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001SXSF4ELF0Z2LGDM",
+    "body": {
+     "chow_current_account": "0017JP8Z1UQ763BVK3",
+     "note": "CHOW: facility now operates as Millstone Care of Sandusky (Millstone Health Partners (Parent Account)). This account preserved for billing history; current account linked via chow_current_account."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:00116ETS45BL7DTQP7",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven Care Center of Alliance: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 1785 Freshley Ave, Alliance, OH 44601 | care_type Skilled Nursing | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/00116ETS45BL7DTQP7",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001NXP9X46CWEPSLSV",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Ashtabula: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: PO Box 517, Ashtabula, OH 44004 | care_type Skilled Nursing | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001NXP9X46CWEPSLSV",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:0016PVXH4B25HWR7QE",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Coldwater: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 90 N Michigan Ave, Coldwater, MI 49036 | care_type Assisted Living | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/0016PVXH4B25HWR7QE",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001EGU7BMJ942ZTRE6",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Owosso: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 1120 W Main St, Owosso, MI 48867 | care_type Assisted Living | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001EGU7BMJ942ZTRE6",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001CF3LDWVRGL09P4F",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Portsmouth: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 2222 Gallia St, Portsmouth, OH 45626 | care_type Skilled Nursing | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001CF3LDWVRGL09P4F",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:0013NUZQHQUEZ8DXEG",
+  "kind": "flag_review",
+  "title": "Flag Chesterton Senior Commons: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 1250 Northwest Franklin St, Chesterton, IN 46304 | care_type Skilled Nursing | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/0013NUZQHQUEZ8DXEG",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001RJU1X4NBWC1Q0G7",
+  "kind": "flag_review",
+  "title": "Flag Riverbend Manor Care Center: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 150 River St, Chagrin Falls, OH 44022 | care_type Assisted Living | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001RJU1X4NBWC1Q0G7",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:0017MN2JYAJBDS8WQZ",
+  "kind": "flag_review",
+  "title": "Flag Sunny Acres Retirement Home: under Bellhaven but not on its website",
+  "evidence": [
+   "CRM: 8060 Willow Creek Lane, Portage, MI 49024 | care_type Memory Care | lifetime_revenue=$0, outstanding_ar=$0.",
+   "This account sits under Bellhaven Senior Living but no matching community appears on Bellhaven's current website \u2014 it may have been sold, closed, or rebranded. No new owner is evidenced, so no re-parenting is proposed.",
+   "Proposed: status \u2192 Needs Review with an explanatory note, so the sales team stops treating it as a current Bellhaven facility until ownership is verified."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/0017MN2JYAJBDS8WQZ",
+    "body": {
+     "status": "Needs Review",
+     "note": "Not listed on Bellhaven's website as of the latest reconciliation run; ownership unverified. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001LGFPBJY4N9MB6KL",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven Crossings of Lima: Bellhaven name under Harborview Care Group (Parent Account), not on Bellhaven's website",
+  "evidence": [
+   "CRM parent is Harborview Care Group (Parent Account); the facility carries the Bellhaven name but does not appear on Bellhaven's current website.",
+   "lifetime_revenue=$47000, outstanding_ar=$0.",
+   "Most likely sold to the current parent with the name not yet rebranded \u2014 or mis-parented. The website gives no basis to move it to Bellhaven, so no re-parenting is proposed; flag for human verification instead."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001LGFPBJY4N9MB6KL",
+    "body": {
+     "status": "Needs Review",
+     "note": "Carries the Bellhaven name but is parented outside Bellhaven and is not on Bellhaven's current website; ownership/name needs verification. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001A34WFSUYHCRBLFT",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Marietta: Bellhaven name under Cedar Trail Communities (Parent Account), not on Bellhaven's website",
+  "evidence": [
+   "CRM parent is Cedar Trail Communities (Parent Account); the facility carries the Bellhaven name but does not appear on Bellhaven's current website.",
+   "lifetime_revenue=$51250, outstanding_ar=$3800.",
+   "Most likely sold to the current parent with the name not yet rebranded \u2014 or mis-parented. The website gives no basis to move it to Bellhaven, so no re-parenting is proposed; flag for human verification instead."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001A34WFSUYHCRBLFT",
+    "body": {
+     "status": "Needs Review",
+     "note": "Carries the Bellhaven name but is parented outside Bellhaven and is not on Bellhaven's current website; ownership/name needs verification. Flagged Needs Review."
+    }
+   }
+  ]
+ },
+ {
+  "fingerprint": "flag_review:001U6RW32TY0WSXZZB",
+  "kind": "flag_review",
+  "title": "Flag Bellhaven of Tiffin: Bellhaven name under Cedar Trail Communities (Parent Account), not on Bellhaven's website",
+  "evidence": [
+   "CRM parent is Cedar Trail Communities (Parent Account); the facility carries the Bellhaven name but does not appear on Bellhaven's current website.",
+   "lifetime_revenue=$84000, outstanding_ar=$12400.",
+   "Most likely sold to the current parent with the name not yet rebranded \u2014 or mis-parented. The website gives no basis to move it to Bellhaven, so no re-parenting is proposed; flag for human verification instead."
+  ],
+  "actions": [
+   {
+    "method": "PATCH",
+    "path": "/accounts/001U6RW32TY0WSXZZB",
+    "body": {
+     "status": "Needs Review",
+     "note": "Carries the Bellhaven name but is parented outside Bellhaven and is not on Bellhaven's current website; ownership/name needs verification. Flagged Needs Review."
+    }
+   }
+  ]
+ }
+]
