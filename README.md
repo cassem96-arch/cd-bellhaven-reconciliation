@@ -1,5 +1,15 @@
 # Bellhaven CRM Reconciliation — Writeup
 
+## At a glance
+
+| | |
+|---|---|
+| **Goal** | Keep a CRM in sync with the company website's list of Bellhaven communities, with a human approving every change before it is written. |
+| **Method** | Python scraper (`scrape.py`) → weighted matcher (`pipeline.py`: name similarity 45%, token overlap 25%, address 20%, city 10%; confident at score ≥ 0.6 with address support ≥ 0.7) → local review app (`app.py`) that writes to the CRM only on Approve. |
+| **Findings** | 16 website locations vs. 121 CRM accounts:<br>• 12 exact matches (no change), 4 name fixes, 0 creates / 0 re-parents / 0 CHOW splits<br>• Phone numbers differed on 6 of 16 matches but were shown as evidence, not proposed as changes<br>• Ownership churn found: one Monroe, MI facility recorded 3 times; stale duplicates in Port Clinton, OH and Erie, PA |
+| **Screenshot** | No screenshot in the repo yet; run `python3 app.py` to see the review queue. Demo script: [DEMO.md](DEMO.md). |
+| **How to run** | `python3 pipeline.py` (read-only proposals), then `python3 app.py` and open http://127.0.0.1:8765. See [Running it](#running-it). |
+
 ## What was built
 
 | Piece | File | Role |
